@@ -3,5 +3,5 @@
   publish = "dist"
 
 [context.production.environment]
-  SUPABASE_URL = "https://ujbxabcvhifiivgierrg.supabase.co"
-  SUPABASE_ANON_KEY = "sb_publishable_KDwuB"
+  VITE_SUPABASE_URL = "https://ujbxabcvhifiivgierrg.supabase.co"
+  VITE_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVqYmhhaWJ2aW1pZ3JzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY4MzQxNjYsImV4cCI6MjA5MjQxMDE2Nn0.yDx6tEf5UF2V60RdrDaoacl_6eoHBynetBei72WOt0w"
